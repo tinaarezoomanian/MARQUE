@@ -1,0 +1,25 @@
+# Database credentials
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS files
+.DS_Store
+__MACOSX/
+
+# Virtual environments
+venv/
+.venv/
+
+# Backup files
+app_backup.py
+*.bak
+
+# Editor settings
+.vscode/
+.idea/

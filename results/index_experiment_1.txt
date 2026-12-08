@@ -1,0 +1,43 @@
+
+DSCI 551 - Vehicle Comparison Database
+Indexing Experiment 1
+
+Query:
+2024 BMW vehicles ordered by combined MPG,
+including engine specifications.
+
+Index tested:
+idx_vehicle_model_year
+ON Vehicle(model_id, model_year)
+
+WITHOUT COMPOSITE INDEX:
+Run 1: 30.1 ms
+Run 2: 28.6 ms
+Run 3: 29.8 ms
+Run 4: 30.0 ms
+Run 5: 27.8 ms
+
+Median: 29.8 ms
+
+WITH COMPOSITE INDEX:
+Run 1: 4.65 ms
+Run 2: 3.82 ms
+Run 3: 1.34 ms
+Run 4: 3.04 ms
+Run 5: 4.21 ms
+
+Median: 3.82 ms
+
+RESULT:
+87.2% reduction in median execution time.
+Approximately 7.8x speedup.
+
+OBSERVATIONS:
+Without the composite index, MySQL performed
+a full table scan of 50,647 Vehicle records.
+
+With the composite index, MySQL used
+idx_vehicle_model_year to look up vehicles
+by model_id and model_year.
+
+Both versions returned 20 rows.
