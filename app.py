@@ -579,7 +579,7 @@ def page_search():
         with st.form("search_form"):
             c1, c2, c3 = st.columns([2.4, 1, 1.1], gap="large", vertical_alignment="bottom")
             manufacturer = c1.text_input("Manufacturer", value="", placeholder="Enter a manufacturer")
-            year = c2.number_input("Model year", min_value=1984, max_value=2030, value=None, placeholder="Enter a year")
+            year = c2.number_input("Model year", min_value=1984, max_value=2027, value=None, placeholder="Enter a year")
             submitted = c3.form_submit_button("Search  →")
 
     with st.container(key="results"):
@@ -637,7 +637,7 @@ def page_filters():
                                             "All-Wheel Drive", "4-Wheel Drive"], horizontal=True, index=None)
             st.markdown("<div style='height:1.5rem'></div>", unsafe_allow_html=True)
             c3, c4 = st.columns([2.4, 1], gap="large", vertical_alignment="center")
-            start_year, end_year = c3.slider("Model year range", 1984, 2026, (1984, 2026))
+            start_year, end_year = c3.slider("Model year range", 1984, 2027, (1984, 2027))
             applied = c4.form_submit_button("Show results  →")
 
     with st.container(key="results"):
@@ -750,7 +750,7 @@ def page_compare():
 # ---------------------------------------------------------------------------
 # Dataset figures supplied by the project author; verify against your own database if they change.
 DATASET_STATS = [("50,647", "Vehicle configurations"), ("145", "Manufacturers"),
-                 ("5,762", "Models"), ("1984–2026", "Model years")]
+                 ("5,762", "Models"), ("1984–2027", "Model years")]
 FEATURES = [("01", "Vehicle Search", "The most efficient vehicles for a manufacturer and model year, with drivetrain and engine details."),
             ("02", "Fuel Economy Filters", "Narrow by fuel type, drivetrain and model-year range."),
             ("03", "Manufacturer Comparison", "Manufacturers ranked by average combined fuel economy across every vehicle record.")]

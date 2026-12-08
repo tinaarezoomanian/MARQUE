@@ -250,9 +250,6 @@ database configuration, and optimizer decisions.
   not actual vehicle sales.
 - Electric vehicle efficiency is measured in MPGe,
   while conventional fuel economy is measured in MPG.
-- The fuel economy filter currently supports model years
-  through 2026, although the included dataset contains
-  2027 records.
 - Additional indexes may improve read performance but
   introduce storage and maintenance costs.
 
